@@ -1,0 +1,24 @@
+# Crisis Classification Model Service Requirements
+# 
+# Core dependencies for running the DeBERTa v3 zero-shot classifier
+# as a FastAPI inference service with GPU support
+
+# Web Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# Data Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# ML Model & Transformers
+transformers==4.35.2
+torch==2.1.1
+
+# Utilities
+python-dotenv==1.0.0
+
+# Optional: For development and testing
+# pytest==7.4.3
+# pytest-asyncio==0.21.1
+# httpx==0.25.1
